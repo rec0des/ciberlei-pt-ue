@@ -1,0 +1,31 @@
+# Ferramentas de IA e sessões
+.claude/
+.claude-flow/
+.playwright-mcp/
+.serena/
+.state/
+.sessions/
+*.jsonl
+
+# Segredos e ambiente
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ZIP gerado: anexar à release do GitHub em vez de versionar
+dist/
+
+# Respostas geradas por tools/testar_skill.py
+testes/resultados/
+
+# Estado local do modo boletim
+ciberlei-estado.md
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
+  <title id="t">CiberLei PT-UE</title>
+  <desc id="d">Skill para Claude: legislação de cibersegurança em Portugal e na União Europeia, explicada a estudantes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#13213D"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B4BB0"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#334155" opacity="0.55"/>
+    </pattern>
+    <clipPath id="round"><rect width="1280" height="420" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1280" height="420" fill="url(#bg)"/>
+    <rect x="760" width="520" height="420" fill="url(#grid)"/>
+    <!-- logótipo A: brasão clássico com listel -->
+    <g transform="translate(910 52)">
+      <path d="M0 0 H200 V150 A100 100 0 0 1 0 150 Z" fill="url(#shield)" stroke="#E07B00" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M12 12 H188 V150 A88 88 0 0 1 12 150 Z" fill="none" stroke="#F8FAFC" stroke-width="2" opacity="0.7"/>
+      <text x="100" y="100" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" letter-spacing="1" fill="#F8FAFC">CIBER</text>
+      <rect x="70" y="116" width="60" height="4" rx="2" fill="#E07B00"/>
+      <text x="100" y="186" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700" letter-spacing="3" fill="#F8FAFC">LEI</text>
+    </g>
+    <polygon points="842,300 884,300 884,346 842,346 858,323" fill="#B45F00"/>
+    <polygon points="1178,300 1136,300 1136,346 1178,346 1162,323" fill="#B45F00"/>
+    <rect x="868" y="288" width="284" height="46" rx="4" fill="#E07B00"/>
+    <text x="1010" y="319" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="6" fill="#FFFFFF">PT · UE</text>
+    <!-- texto -->
+    <text x="72" y="92" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2.4" fill="#94A3B8">SKILL PARA CLAUDE  ·  PORTUGAL + UNIÃO EUROPEIA</text>
+    <text x="68" y="178" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="78" font-weight="700" fill="#FFFFFF">CiberLei PT-UE</text>
+    <rect x="72" y="204" width="78" height="6" rx="3" fill="#E07B00"/>
+    <text font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#CBD5E1">
+      <tspan x="72" y="254">A lei da cibersegurança explicada a estudantes:</tspan>
+      <tspan x="72" y="288">o que mudou, o que podes testar e como praticar sem sair da lei.</tspan>
+    </text>
+    <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">
+      <rect x="72" y="326" width="226" height="36" rx="18" fill="none" stroke="#475569" stroke-width="1.5"/>
+      <text x="185" y="349" text-anchor="middle">Lei do Cibercrime · 8.º-A</text>
+      <rect x="310" y="326" width="76" height="36" rx="18" fill="none" stroke="#475569" stroke-width="1.5"/>
+      <text x="348" y="349" text-anchor="middle">RGPD</text>
+      <rect x="398" y="326" width="72" height="36" rx="18" fill="none" stroke="#475569" stroke-width="1.5"/>
+      <text x="434" y="349" text-anchor="middle">NIS2</text>
+      <rect x="482" y="326" width="64" height="36" rx="18" fill="none" stroke="#475569" stroke-width="1.5"/>
+      <text x="514" y="349" text-anchor="middle">CRA</text>
+      <rect x="558" y="326" width="180" height="36" rx="18" fill="#E07B00"/>
+      <text x="648" y="349" text-anchor="middle" fill="#FFFFFF">Boletim DR + JOUE</text>
+    </g>
+  </g>
+</svg>
